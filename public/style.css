@@ -1,0 +1,30 @@
+.hero {
+    height: 70vh;
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+}
+
+.feature-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* Button hover animation */
+.btn-primary {
+    transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: #2e59d9;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero {
+        height: 50vh;
+        text-align: center;
+    }
+}
